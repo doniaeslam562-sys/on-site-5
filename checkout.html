@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="custom-navbar navbar navbar-expand-md navbar-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-1" href="index.html">Furni<span>.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsFurni">
+                <span class="navbar-toggler-icon"></span></button>
+
+            <div class="collapse navbar-collapse" id="navbarsFurni">
+                <ul class="custom-navbar-nav navbar-nav ms-auto mb-2 mb-md-0">
+                    <li class="nav-item active me-3"><a class="nav-link m" href="index.html">Home</a></li>
+                    <li class="nav-item me-3"><a class="nav-link m" href="shop.html">Shop</a></li>
+                    <li class="nav-item me-3"><a class="nav-link m" href="about.html">About Us</a></li>
+                    <li class="nav-item me-3"><a class="nav-link m" href="services.html">Services</a></li>
+                    <li class="nav-item me-3"><a class="nav-link m" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link m" href="contact.html">Contact Us</a></li>
+                </ul>
+
+                <ul class="custom-navbar-cta navbar-nav ms-5">
+                    <li class="nav-item"><a class="nav-link" href="#"><img src="images/user.svg" alt=""></a></li>
+                    <li class="nav-item"><a class="nav-link" href="cart.html"><img src="images/cart.svg" alt=""></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5 expected">
+                    <h1 class="text-white fw-bold fs-1 pb-4 pt-5">Checkout</h1>
+                    <p class="p pb-3">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam
+                        vulputate
+                        velit imperdiet dolor tempor tristique.</p>
+                    <button class="b1">Shop Now</button>
+                    <button class="b2">Explore</button>
+                </div>
+                <div class="col-lg-7 hero-img-wrap">
+                    <img src="images/couch.png" alt="" class=" img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="login">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 click-here">
+                    <p>Returning customer? <a href="#">Click here</a> to login</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6">
+                    <h3>Billing Details</h3>
+                    <form>
+                       <div class="container">
+                         <label for="countary">Countary <span>*</span></label>
+                        <br>
+                        <input type="text"  id="countary" placeholder="Select a countary" class="input">
+                        <br>
+                        <div class="d-flex">
+                            <div class="col-md me-4">
+                            <label for="name">First Name <span>*</span></label>
+                        <br>
+                        <input type="text" id="name" class="input">
+                        </div>
+                        <div class="col-md">
+                            <label for="name">Last Name <span>*</span></label>
+                        <br>
+                        <input type="text" id="name" class="input">
+                        </div>
+                        </div>
+                        <br>
+                        <label for="company">Company <span>*</span></label>
+                        <br>
+                        <input type="text" id="company" class="input">
+                        <br>
+                        <label for="address">Address <span>*</span></label>
+                        <br>
+                        <input type="text"  id="address" placeholder="Street address" class="input">
+                        <br>
+                        <br>
+                        <input type="text" id="address" placeholder="Apartment, suite, unit etc.(optional)" class="input">
+                        <br>
+                        <div class="d-flex">
+                            <div class="col-md me-4 mt-2">
+                            <label for="state">State / Contary <span>*</span></label>
+                        <br>
+                        <input type="text" id="state" class="input">
+                        </div>
+                        <br>
+                        <div class="col-md mt-2">
+                            <label for="posta">Posta / Zip <span>*</span></label>
+                        <br>
+                        <input type="text" id="posta" class="input">
+                        </div>
+                        </div>
+                        <br>
+                        <div class="d-flex">
+                            <div class="col-md me-4">
+                            <label for="email">Email Address <span>*</span></label>
+                        <br>
+                        <input type="email" id="email" class="input">
+                        </div>
+                        <br>
+                       <div class="col-md">
+                         <label for="phone">Phone <span>*</span></label>
+                        <br>
+                        <input type="number" id="phone" placeholder="Phone Number" class="input">
+                       </div>
+                        </div>
+                        <br>
+                        <input type="checkbox" class="mt-4"> Create an account?
+                        <br>
+                        <input type="checkbox" class="mb-3"> Ship To A Different Address?
+                        <br>
+                        <label for="order" class="text-dark pb-2">Order Notes</label>
+                        <br>
+                        <textarea  id="order" cols="50" rows="7" placeholder="Write your notes here..."></textarea>
+                       </div>
+                    </form>
+
+
+                </div>
+                <div class="col-md-6">
+                    <h3>Coupon Code</h3>
+                    <div class="coupon-code">
+                        <h6 class="mb-3">Enter your coupon code if you have one</h6>
+                        <input type="text" placeholder="Coupon Code">
+                        <button><a href="#">Apply</a></button>
+                    </div>
+                    <div class="row">
+                       <div class="col-md-12">
+                         <h3>Your Order</h3>
+                        <div class="col-md-12 tables">
+                            <table class="table w-70">
+                                    <tr>
+                                        <th>Product</th>
+                                        <th>Total</th>
+                                    </tr>
+                                    <tr>
+                                        <td>Top Up T-Shirt x 1</td>
+                                        <td>$250.00</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Polo Shirt x 1</td>
+                                        <td>$100.00</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Cart Subtotal</td>
+                                        <td>$350.00</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Order Total</td>
+                                        <td>$350.00</td>
+                                    </tr>     
+                            </table>
+                            <div class="payment mt-5">
+                                <a href="#" class="text-dark">Direct Bank Transfer</a>
+                            </div>
+                            <div class="payment mt-4">
+                                <a href="#" class="text-dark">Cheque Payment</a>
+                            </div>
+                            <div class="payment mt-4">
+                                <a href="#" class="text-dark">Paypal</a>
+                            </div>
+                            <button><a href="order-placement.html">Place Ordder</a></button>
+                        </div>
+                       </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+     <section class="Contact_Us">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="d-flex mb-2 info">
+          <img src="images/envelope-outline.svg" alt="">
+          <h5>Subscribe to Newsletter</h5>
+          </div>
+          <div class="about">
+            <input type="text" placeholder="Entar Your name">
+          <input type="email" placeholder="Enter Your email">
+          <a href="#"><i class="fa-solid fa-paper-plane"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-6 sofa ms-auto">
+          <img src="images/sofa.png" alt="" >
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="footer">
+    <div class="container">
+        <div class="row Subscribe">
+        <div class="col-lg-5 furni">
+          <h4>Furni.</h4>
+          <p class="pt-3 pb-4">Donec facilisis quam ut purus rutrum lobortis. Donec vitae <br> odio quis nisl dapibus malesuada. Nullam ac aliquet velit. <br> Aliquam vulputate velit imperdiet dolor tempor tristique. <br> Pellentesque habitant</p>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+        <div class="col mt-5">
+          <ul>
+            <li><a href="About us">About us</a></li>
+            <li><a href="Services">Services</a></li>
+            <li><a href="Blog">Blog</a></li>
+            <li><a href="Contact us">Contact us</a></li>
+          </ul>
+        </div>
+        <div class="col mt-5">
+          <ul>
+            <li><a href="#">Support</a></li>
+            <li><a href="#">Knowledge base</a></li>
+            <li><a href="#">Live chat</a></li>
+          </ul>
+        </div>
+        <div class="col mt-5">
+          <ul>
+            <li><a href="#">Jobs</a></li>
+            <li><a href="#">Our team</a></li>
+            <li><a href="#">Leadership</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="col mt-5">
+          <ul>
+            <li><a href="#">Nordic Chair</a></li>
+            <li><a href="#">Kruzo Aero</a></li>
+            <li><a href="#">Ergonomic Chair</a></li>
+          </ul>
+        </div>
+      </div>
+      </div> 
+      
+    </div>
+    <hr>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-9">
+          <div class="copyright">
+            <p>Copyright &copy2026.All Rights Reserved. — Designed with love by <a href="#" >Untree.co</a> Distributed By <br>ThemeWagon</p>
+          </div>
+        </div>
+        <div class="col-lg-3">
+            <div class="copyright link d-flex">
+              <p class="ms-4"><a href="#" >Terms & Conditions</a></p>
+            <p class="ms-4"><a href="#" >Privacy Policy</a></p>
+            </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
+
+
